@@ -1,0 +1,23 @@
+{
+  "name": "actividad_apropiacion-async",
+  "version": "1.0.0",
+  "main": "app1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "run": "node app1.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DesarrolladorPrimary/actividad_apropiaci-n-async.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DesarrolladorPrimary/actividad_apropiaci-n-async/issues"
+  },
+  "homepage": "https://github.com/DesarrolladorPrimary/actividad_apropiaci-n-async#readme",
+  "description": "",
+  "dependencies": {
+    "prompt-async": "^0.9.9"
+  }
+}
