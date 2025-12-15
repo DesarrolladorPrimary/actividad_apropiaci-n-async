@@ -18,6 +18,7 @@
   "homepage": "https://github.com/DesarrolladorPrimary/actividad_apropiaci-n-async#readme",
   "description": "",
   "dependencies": {
-    "prompt-async": "^0.9.9"
-  }
+    "prompt-sync": "^4.2.0"
+  },
+  "type": "module"
 }
